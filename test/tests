@@ -13,7 +13,7 @@ case "${STACK}" in
 		;;
 esac
 
-default_tomcat_version="9.0.123.0"
+default_tomcat_version="9.0.125.0"
 
 
 test::war::defaults() {
@@ -75,9 +75,9 @@ test::war::jvm25() {
 
 test::war::tomcat9() {
 # Tests a deployment of a war app
-# Specifying we want Tomcat 9.0.119.0 via environment
+# Specifying we want Tomcat 9.0.124.0 via environment
 
-	JAVA_WEBAPP_RUNNER_VERSION="9.0.119.0"
+	JAVA_WEBAPP_RUNNER_VERSION="9.0.124.0"
 	export JAVA_WEBAPP_RUNNER_VERSION
 
 	test::utils::setupFixture "war_defaults"
@@ -87,13 +87,13 @@ test::war::tomcat9() {
 
 test::war::tomcat10() {
 # Tests a deployment of a war app
-# Specifying we want Tomcat 10.1.56.0 via environment
+# Specifying we want Tomcat 10.1.62.0 via environment
 # Specifying we want JVM 25 via environment (required for Tomcat 10).
 
 	JAVA_VERSION="25"
 	export JAVA_VERSION
 
-	JAVA_WEBAPP_RUNNER_VERSION="10.1.56.0"
+	JAVA_WEBAPP_RUNNER_VERSION="10.1.62.0"
 	export JAVA_WEBAPP_RUNNER_VERSION
 
 	test::utils::setupFixture "war_defaults"
